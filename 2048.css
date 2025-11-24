@@ -1,0 +1,73 @@
+body {
+    text-align: center;
+
+    background-color: bisque;
+    color: darkred;
+}
+
+button {
+    border-width: 2px;
+    border-color: darkred;
+    border-radius: 5%;
+
+    width: 10%;
+
+    background-color: brown;
+    color: bisque;
+
+    font-size: 2cqw;
+    font-weight: bold;
+}
+
+button:disabled {
+    border-color: bisque;
+    color: chocolate;
+}
+
+#gridC2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#gridContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 1500px;
+}
+
+#grid {
+    display: flex;
+    flex-wrap: wrap;
+    
+    width: 50%;
+    height: 0; 
+    padding-bottom: 50%;
+    /*1:1 dynamic size div*/
+    
+    border-radius: 5px;
+    background-color: darkred;
+    color: bisque;
+
+    /*font?*/
+}
+
+#grid div {
+    display: flex;
+    justify-content: center;
+    
+    width: 22%;
+    height: 0;
+    padding-bottom: 22%;
+    margin: 1.5%;
+
+    background-color: yellow;
+    color: darkred;
+
+    font-size: 6cqw;
+
+    border-radius: 10px;
+}
